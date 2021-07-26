@@ -1,0 +1,8 @@
+- [Home](https://github.com/MC-Raptors-Who-Code/JavaBot/wiki)
+- Setup
+    - [Creating a Bot Account](https://github.com/MC-Raptors-Who-Code/JavaBot/wiki/Creating-a-Bot-Account)
+    - [General Setup](https://github.com/MC-Raptors-Who-Code/JavaBot/wiki/General-Setup)
+    - [Google Setup](https://github.com/MC-Raptors-Who-Code/JavaBot/wiki/Google-Setup)
+- Adding features
+    - [Creating a command](https://github.com/MC-Raptors-Who-Code/JavaBot/wiki/Creating-a-command)
+    - [Creating a command category](https://github.com/MC-Raptors-Who-Code/JavaBot/wiki/Creating-a-command-category)
